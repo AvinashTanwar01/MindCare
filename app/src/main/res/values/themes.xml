@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- A simple, default, no-error theme -->
+    <style name="Theme.MindCareApp" parent="android:Theme.Material.Light.NoActionBar">
+        <!-- No custom colors or attributes -->
+    </style>
+</resources>
